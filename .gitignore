@@ -1,0 +1,15 @@
+# Data files — too large for git, stored in Unity Catalog volumes instead
+*.csv
+*.parquet
+*.pdf
+
+# Databricks / Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.databricks/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
